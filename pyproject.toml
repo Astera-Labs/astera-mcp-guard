@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astera-mcp-guard"
+version = "1.0.0"
+description = "Zero-PyTorch 10-82 MB CPU prompt-injection & MCP tool-poisoning guards distilled via 64-d Platonic Security Consensus (Apache-2.0)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "onnxruntime>=1.18",
+    "transformers>=4.48",
+    "huggingface_hub>=0.25",
+]
+
+[project.urls]
+Homepage = "https://github.com/Astera-Labs/astera-mcp-guard"
+Models = "https://huggingface.co/Astera-Labs"
+Demo = "https://huggingface.co/spaces/Astera-Labs/astera-mcp-guard-demo"
+
+[tool.setuptools]
+py-modules = ["astera_guard"]
