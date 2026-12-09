@@ -9,6 +9,7 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-mcp-guard/blob/main/examples/quickstart_cpu.ipynb)
 
 ### Try It in 1 Click (Zero GPU, Zero PyTorch)
+- **Live Head-to-Head on *Your* Data (Speed, Size & Accuracy vs `protectai-v2` & `deepset`):** [![Compare on Your Data](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-mcp-guard/blob/main/examples/compare_on_your_data.ipynb) (`examples/compare_on_your_data.ipynb`)
 - **Live Interactive CPU Demo (HF Space):** [huggingface.co/spaces/Astera-Labs/astera-mcp-guard-demo](https://huggingface.co/spaces/Astera-Labs/astera-mcp-guard-demo) — test `Nano`, `Small`, and `Pro` side-by-side in real time
 - **Free Colab CPU Notebooks:**
 - **Interactive CPU Quickstart & Cascade Demo:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-mcp-guard/blob/main/examples/quickstart_cpu.ipynb) (`examples/quickstart_cpu.ipynb`)
